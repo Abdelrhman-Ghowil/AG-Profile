@@ -99,20 +99,17 @@ const Contact = () => {
       ref={sectionRef}
       className="relative py-24 overflow-hidden"
     >
-      {/* Background */}
       <div className="absolute inset-0 bg-gradient-to-b from-background via-background/95 to-background" />
-      
-      {/* Decorative Elements */}
-      <div className="absolute top-40 right-0 w-96 h-96 bg-blue-500/5 rounded-full blur-3xl" />
-      <div className="absolute bottom-40 left-0 w-96 h-96 bg-purple-500/5 rounded-full blur-3xl" />
+      <div className="absolute top-40 right-0 w-96 h-96 bg-primary/10 rounded-full blur-3xl" />
+      <div className="absolute bottom-40 left-0 w-96 h-96 bg-white/5 rounded-full blur-3xl" />
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Section Header */}
         <div className={`text-center mb-16 transition-all duration-700 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
-          <span className="inline-block px-4 py-2 rounded-full bg-green-500/10 text-green-400 text-sm font-medium mb-4">
+          <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/10 bg-white/5 text-primary text-sm font-medium mb-4">
+            <span className="w-1.5 h-1.5 rounded-full bg-primary" />
             {t('contact.badge')}
           </span>
-          <h2 className="text-4xl sm:text-5xl font-bold mb-6">
+          <h2 className="font-display text-4xl sm:text-5xl font-bold mb-6">
             <span className="text-white">{t('contact.title').split(' ').slice(0, -1).join(' ')} </span>
             <span className="text-gradient">{t('contact.title').split(' ').slice(-1)}</span>
           </h2>
@@ -129,18 +126,18 @@ const Contact = () => {
               {contactInfo.map((info, index) => (
                 <div
                   key={info.label}
-                  className="glass-effect rounded-xl p-5 flex items-center gap-4 hover:bg-white/10 transition-all duration-300 group"
+                  className="rounded-2xl border border-white/10 bg-white/[0.03] p-5 flex items-center gap-4 hover:bg-white/[0.06] transition-all duration-300 group"
                   style={{ animationDelay: `${index * 0.1}s` }}
                 >
-                  <div className={`w-12 h-12 rounded-xl bg-gradient-to-br ${info.color} flex items-center justify-center shadow-lg group-hover:shadow-xl transition-shadow`}>
-                    <info.icon className="w-6 h-6 text-white" />
+                  <div className="w-12 h-12 rounded-2xl border border-primary/25 bg-primary/15 flex items-center justify-center shadow-lg shadow-primary/10 group-hover:shadow-primary/15 transition-shadow">
+                    <info.icon className="w-6 h-6 text-primary" />
                   </div>
                   <div className="flex-1">
                     <p className="text-sm text-muted-foreground">{info.label}</p>
                     {info.href ? (
                       <a
                         href={info.href}
-                        className="text-white font-medium hover:text-blue-400 transition-colors"
+                        className="text-white font-medium hover:text-primary transition-colors"
                       >
                         {info.value}
                       </a>
@@ -153,8 +150,8 @@ const Contact = () => {
             </div>
 
             {/* Social Links */}
-            <div className="glass-effect rounded-2xl p-6">
-              <h3 className="text-lg font-semibold text-white mb-4">{t('contact.followMe')}</h3>
+            <div className="rounded-3xl border border-white/10 bg-white/[0.03] p-6">
+              <h3 className="font-display text-lg font-semibold text-white mb-4">{t('contact.followMe')}</h3>
               <div className="flex gap-4">
                 {socialLinks.map((social) => (
                   <a
@@ -162,18 +159,18 @@ const Contact = () => {
                     href={social.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className={`w-12 h-12 rounded-xl bg-gradient-to-br ${social.color} flex items-center justify-center shadow-lg hover:shadow-xl hover:scale-110 transition-all duration-300`}
+                    className="w-12 h-12 rounded-2xl border border-white/10 bg-white/5 flex items-center justify-center shadow-lg hover:shadow-xl hover:scale-110 transition-all duration-300"
                     title={social.label}
                   >
-                    <social.icon className="w-5 h-5 text-white" />
+                    <social.icon className="w-5 h-5 text-white/80" />
                   </a>
                 ))}
               </div>
             </div>
 
             {/* Quick Message */}
-            <div className="glass-effect rounded-2xl p-6">
-              <h3 className="text-lg font-semibold text-white mb-2">{t('contact.available')}</h3>
+            <div className="rounded-3xl border border-white/10 bg-white/[0.03] p-6">
+              <h3 className="font-display text-lg font-semibold text-white mb-2">{t('contact.available')}</h3>
               <p className="text-muted-foreground text-sm">
                 {t('contact.availableText')}
               </p>
@@ -182,8 +179,8 @@ const Contact = () => {
 
           {/* Contact Form */}
           <div className={`transition-all duration-700 delay-300 ${isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-10'}`}>
-            <form onSubmit={handleSubmit} className="glass-effect rounded-2xl p-8">
-              <h3 className="text-xl font-semibold text-white mb-6">{t('contact.form.title')}</h3>
+            <form onSubmit={handleSubmit} className="rounded-3xl border border-white/10 bg-white/[0.03] p-8">
+              <h3 className="font-display text-xl font-semibold text-white mb-6">{t('contact.form.title')}</h3>
               
               <div className="space-y-6">
                 <div>
@@ -193,7 +190,7 @@ const Contact = () => {
                     placeholder={t('contact.form.namePlaceholder')}
                     value={formData.name}
                     onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                    className="bg-white/5 border-white/10 text-white placeholder:text-muted-foreground focus:border-blue-500"
+                    className="bg-white/5 border-white/10 text-white placeholder:text-muted-foreground focus:border-primary"
                     required
                   />
                 </div>
@@ -205,7 +202,7 @@ const Contact = () => {
                     placeholder={t('contact.form.emailPlaceholder')}
                     value={formData.email}
                     onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                    className="bg-white/5 border-white/10 text-white placeholder:text-muted-foreground focus:border-blue-500"
+                    className="bg-white/5 border-white/10 text-white placeholder:text-muted-foreground focus:border-primary"
                     required
                   />
                 </div>
@@ -216,14 +213,14 @@ const Contact = () => {
                     placeholder={t('contact.form.messagePlaceholder')}
                     value={formData.message}
                     onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                    className="bg-white/5 border-white/10 text-white placeholder:text-muted-foreground focus:border-blue-500 min-h-[150px]"
+                    className="bg-white/5 border-white/10 text-white placeholder:text-muted-foreground focus:border-primary min-h-[150px]"
                     required
                   />
                 </div>
 
                 <Button
                   type="submit"
-                  className="w-full bg-gradient-to-r from-blue-500 to-purple-600 hover:from-blue-600 hover:to-purple-700 text-white py-6 rounded-xl shadow-lg shadow-blue-500/25 transition-all duration-300 hover:shadow-blue-500/40"
+                  className="w-full bg-primary text-primary-foreground hover:bg-primary/90 py-6 rounded-2xl shadow-lg shadow-primary/15 transition-all duration-300 hover:shadow-primary/25"
                 >
                   <Send className={`w-5 h-5 ${isRTL ? 'ml-2' : 'mr-2'}`} />
                   {t('contact.form.send')}

@@ -15,13 +15,13 @@ html {
 
 /* Custom selection color */
 ::selection {
-  background: rgba(59, 130, 246, 0.3);
+  background: hsl(var(--primary) / 0.25);
   color: white;
 }
 
 /* Focus styles */
 *:focus-visible {
-  outline: 2px solid rgba(59, 130, 246, 0.5);
+  outline: 2px solid hsl(var(--primary) / 0.6);
   outline-offset: 2px;
 }
 

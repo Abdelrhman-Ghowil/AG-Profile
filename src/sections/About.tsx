@@ -26,11 +26,26 @@ const About = () => {
   }, [])
 
   const stats = [
-    { icon: Briefcase, label: t('about.stats.years'), value: '+3', color: 'blue' },
-    { icon: TrendingUp, label: t('about.stats.projects'), value: '+10', color: 'purple' },
-    { icon: Award, label: t('about.stats.certificates'), value: '+5', color: 'cyan' },
-    { icon: GraduationCap, label: t('about.stats.specialization'), value: '1', color: 'pink' },
+    { icon: Briefcase, label: t('about.stats.years'), value: '+3', tone: 'primary' as const },
+    { icon: TrendingUp, label: t('about.stats.projects'), value: '+10', tone: 'glass' as const },
+    { icon: Award, label: t('about.stats.certificates'), value: '+5', tone: 'glass' as const },
+    { icon: GraduationCap, label: t('about.stats.specialization'), value: '1', tone: 'glass' as const },
   ]
+
+  const toneClass = {
+    primary: {
+      wrap: 'border-primary/20 bg-primary/10',
+      iconWrap: 'border-primary/25 bg-primary/15',
+      icon: 'text-primary',
+      value: 'text-primary',
+    },
+    glass: {
+      wrap: 'border-white/10 bg-white/[0.03]',
+      iconWrap: 'border-white/10 bg-white/5',
+      icon: 'text-white/80',
+      value: 'text-white',
+    },
+  }
 
   return (
     <section
@@ -38,20 +53,17 @@ const About = () => {
       ref={sectionRef}
       className="relative py-24 overflow-hidden"
     >
-      {/* Background Gradient */}
       <div className="absolute inset-0 bg-gradient-to-b from-background via-background/95 to-background" />
-      
-      {/* Decorative Elements */}
-      <div className="absolute top-20 left-10 w-72 h-72 bg-blue-500/10 rounded-full blur-3xl" />
-      <div className="absolute bottom-20 right-10 w-72 h-72 bg-purple-500/10 rounded-full blur-3xl" />
+      <div className="absolute top-20 left-10 w-72 h-72 bg-primary/10 rounded-full blur-3xl" />
+      <div className="absolute bottom-20 right-10 w-72 h-72 bg-white/5 rounded-full blur-3xl" />
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Section Header */}
         <div className={`text-center mb-16 transition-all duration-700 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
-          <span className="inline-block px-4 py-2 rounded-full bg-blue-500/10 text-blue-400 text-sm font-medium mb-4">
+          <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/10 bg-white/5 text-primary text-sm font-medium mb-4">
+            <span className="w-1.5 h-1.5 rounded-full bg-primary" />
             {t('about.badge')}
           </span>
-          <h2 className="text-4xl sm:text-5xl font-bold mb-6">
+          <h2 className="font-display text-4xl sm:text-5xl font-bold mb-6">
             <span className="text-white">{t('about.title').split(' ')[0]} </span>
             <span className="text-gradient">{t('about.title').split(' ').slice(1).join(' ')}</span>
           </h2>
@@ -60,8 +72,8 @@ const About = () => {
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           {/* Left Content */}
           <div className={`space-y-6 transition-all duration-700 delay-200 ${isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-10'}`}>
-            <div className="glass-effect rounded-2xl p-8">
-              <h3 className="text-2xl font-bold text-white mb-4">
+            <div className="rounded-3xl border border-white/10 bg-white/[0.03] p-8">
+              <h3 className="font-display text-2xl font-bold text-white mb-4">
                 {t('about.subtitle')}
               </h3>
               <p className="text-muted-foreground leading-relaxed mb-4">
@@ -73,10 +85,10 @@ const About = () => {
             </div>
 
             {/* Experience Card */}
-            <div className="glass-effect rounded-2xl p-6">
+            <div className="rounded-3xl border border-white/10 bg-white/[0.03] p-6">
               <div className="flex items-center gap-4 mb-4">
-                <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center">
-                  <Briefcase className="w-6 h-6 text-white" />
+                <div className="w-12 h-12 rounded-2xl border border-primary/25 bg-primary/15 flex items-center justify-center">
+                  <Briefcase className="w-6 h-6 text-primary" />
                 </div>
                 <div>
                   <h4 className="text-lg font-semibold text-white">{t('about.experience.title')}</h4>
@@ -89,10 +101,10 @@ const About = () => {
             </div>
 
             {/* Education Card */}
-            <div className="glass-effect rounded-2xl p-6">
+            <div className="rounded-3xl border border-white/10 bg-white/[0.03] p-6">
               <div className="flex items-center gap-4 mb-4">
-                <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-purple-500 to-pink-600 flex items-center justify-center">
-                  <GraduationCap className="w-6 h-6 text-white" />
+                <div className="w-12 h-12 rounded-2xl border border-white/10 bg-white/5 flex items-center justify-center">
+                  <GraduationCap className="w-6 h-6 text-white/80" />
                 </div>
                 <div>
                   <h4 className="text-lg font-semibold text-white">{t('about.education.title')}</h4>
@@ -107,19 +119,22 @@ const About = () => {
 
           {/* Right Content - Stats */}
           <div className={`grid grid-cols-2 gap-6 transition-all duration-700 delay-400 ${isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-10'}`}>
-            {stats.map((stat, index) => (
-              <div
-                key={stat.label}
-                className="glass-effect rounded-2xl p-6 text-center hover:bg-white/10 transition-all duration-300 hover:scale-105 group"
-                style={{ animationDelay: `${index * 0.1}s` }}
-              >
-                <div className={`w-16 h-16 mx-auto mb-4 rounded-2xl bg-${stat.color}-500/20 flex items-center justify-center group-hover:bg-${stat.color}-500/30 transition-colors`}>
-                  <stat.icon className={`w-8 h-8 text-${stat.color}-400`} />
+            {stats.map((stat, index) => {
+              const tone = toneClass[stat.tone]
+              return (
+                <div
+                  key={stat.label}
+                  className={`rounded-3xl border p-6 text-center hover:bg-white/[0.06] transition-all duration-300 hover:scale-[1.02] group ${tone.wrap}`}
+                  style={{ animationDelay: `${index * 0.1}s` }}
+                >
+                  <div className={`w-16 h-16 mx-auto mb-4 rounded-2xl border flex items-center justify-center transition-colors ${tone.iconWrap}`}>
+                    <stat.icon className={`w-8 h-8 ${tone.icon}`} />
+                  </div>
+                  <div className={`text-4xl font-bold mb-2 ${tone.value}`}>{stat.value}</div>
+                  <div className="text-sm text-muted-foreground">{stat.label}</div>
                 </div>
-                <div className="text-4xl font-bold text-gradient mb-2">{stat.value}</div>
-                <div className="text-sm text-muted-foreground">{stat.label}</div>
-              </div>
-            ))}
+              )
+            })}
           </div>
         </div>
       </div>
