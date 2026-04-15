@@ -1,0 +1,145 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "name": "Abdelrhman",
+    "surname": "Ghowil",
+    "title": "Specialized in",
+    "automation": "Automation",
+    "integration": "App Integration",
+    "description": "I develop smart digital solutions that improve processes and increase efficiency using modern automation tools",
+    "viewWork": "View My Work",
+    "contactMe": "Contact Me"
+  },
+  "about": {
+    "badge": "About Me",
+    "title": "Who Am I?",
+    "subtitle": "Automation & Integration Solutions Developer",
+    "description1": "I am Abdelrhman Ahmed Ghowil, a programmer specializing in automation and app integration. I have extensive experience in developing smart digital solutions that improve processes and increase efficiency.",
+    "description2": "I work on connecting various applications and tools to create integrated systems that work automatically, saving time and effort while reducing human errors. I believe that technology should serve people and make their work life easier.",
+    "experience": {
+      "title": "Work Experience",
+      "company": "Database - Sites Master Company",
+      "description": "Database management, data extraction, data analysis, and technical support"
+    },
+    "education": {
+      "title": "Education",
+      "university": "Suez Canal University",
+      "degree": "Bachelor of Software Engineering (2018 - 2023) - Very Good"
+    },
+    "stats": {
+      "years": "Years Experience",
+      "projects": "Projects Completed",
+      "certificates": "Certificates",
+      "specialization": "Specialization"
+    }
+  },
+  "skills": {
+    "badge": "Skills",
+    "title": "My Tools & Skills",
+    "subtitle": "I use a variety of tools and technologies to build integrated automation solutions",
+    "automationTools": "Automation Tools",
+    "technicalSkills": "Technical Skills",
+    "softSkills": "Soft Skills",
+    "languages": "Languages",
+    "arabic": "Arabic",
+    "english": "English",
+    "native": "Native",
+    "fluent": "Fluent"
+  },
+  "projects": {
+    "badge": "Projects",
+    "title": "My Completed Work",
+    "subtitle": "A collection of successful projects combining automation, analysis, and integration",
+    "viewDetails": "View Details",
+    "technologies": "Technologies Used",
+    "visitSite": "Visit Website",
+    "viewCode": "View Code",
+    "featured": "Featured Projects",
+    "featuredBadge": "Featured",
+    "other": "Other Projects",
+    "items": {
+      "hrEval": {
+        "title": "HR Evaluation System",
+        "description": "Comprehensive employee performance evaluation system with competency framework",
+        "details": "An integrated platform for employee performance evaluation including competency frameworks, evaluation forms, analytics and reports, and evaluation cycle management."
+      },
+      "realEstate": {
+        "title": "Ninja Real Estate",
+        "description": "Full-featured real estate platform with Google Maps integration",
+        "details": "A modern real estate platform that enables property search, map display, listing management, and filtering results by various criteria."
+      },
+      "hr": {
+        "title": "HR Management System",
+        "description": "Advanced integration between ClickUp, Zapier, Google Sheets, Gmail, and PandaDoc for comprehensive HR management",
+        "details": "An integrated system for human resources management that automates recruitment processes, employee performance tracking, and document management."
+      },
+      "photomater": {
+        "title": "Photomater",
+        "description": "Image enhancement and processing automation platform using AI technologies",
+        "details": "A comprehensive platform for automatic image processing using artificial intelligence, including quality enhancement, background removal, and resizing."
+      },
+      "seo": {
+        "title": "SEO Workflow Automation",
+        "description": "Complete automation for SEO reports and tasks using App Script and Google Sheets",
+        "details": "A comprehensive automation system for tracking SEO performance, generating automatic reports, and monitoring keywords."
+      },
+      "scraping": {
+        "title": "Scraping Tool - HungerStation",
+        "description": "Custom data extraction tool developed specifically for HungerStation platform",
+        "details": "A powerful tool for extracting restaurant and product data from the HungerStation platform for analysis and comparison."
+      },
+      "certs": {
+        "title": "Certificate Alerts",
+        "description": "Smart alert system integrated with ClickUp, Slack, and Gmail",
+        "details": "An integrated system for managing employee certificates with automatic alerts before expiration dates."
+      }
+    }
+  },
+  "contact": {
+    "badge": "Contact Me",
+    "title": "Let's Start a New Project",
+    "subtitle": "Have a project idea or need an automation solution? I'm here to help!",
+    "email": "Email",
+    "phone": "Phone",
+    "location": "Location",
+    "locationValue": "Ismailia, Egypt",
+    "followMe": "Follow Me",
+    "available": "Available for Freelance",
+    "availableText": "I'm currently available to take on new projects in automation and integration. Feel free to reach out to discuss your idea.",
+    "form": {
+      "title": "Send a Message",
+      "name": "Name",
+      "namePlaceholder": "Enter your name",
+      "emailPlaceholder": "Enter your email",
+      "message": "Message",
+      "messagePlaceholder": "Write your message here...",
+      "send": "Send Message",
+      "success": "Message Sent!",
+      "successDesc": "I will get back to you as soon as possible."
+    }
+  },
+  "footer": {
+    "copyright": "All rights reserved © {{year}} Abdelrhman Ghowil",
+    "madeWith": "Made with",
+    "using": "using React & Tailwind",
+    "backToTop": "Back to Top"
+  },
+  "softSkills": {
+    "teamwork": "Teamwork",
+    "creative": "Creative Thinking",
+    "organization": "Organization",
+    "problem": "Problem Solving",
+    "communication": "Communication",
+    "time": "Time Management"
+  },
+  "language": {
+    "ar": "العربية",
+    "en": "English"
+  }
+}
