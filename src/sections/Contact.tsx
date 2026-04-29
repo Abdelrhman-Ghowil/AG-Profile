@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { Mail, Phone, MapPin, Send, Linkedin, Github, MessageCircle } from 'lucide-react'
+import { Mail, Phone, MapPin, Send, Linkedin, Globe, MessageCircle } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { Textarea } from '@/components/ui/textarea'
@@ -76,13 +76,13 @@ const Contact = () => {
     {
       icon: Linkedin,
       label: 'LinkedIn',
-      href: '#',
+      href: 'https://www.linkedin.com/in/abdelrhman-ghowil/',
       color: 'from-blue-600 to-blue-700',
     },
     {
-      icon: Github,
-      label: 'GitHub',
-      href: '#',
+      icon: Globe,
+      label: 'Profile',
+      href: 'https://abdelrhmanghowil.vercel.app/',
       color: 'from-gray-600 to-gray-700',
     },
     {
