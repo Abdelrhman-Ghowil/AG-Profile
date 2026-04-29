@@ -76,13 +76,13 @@ const Contact = () => {
     {
       icon: Linkedin,
       label: 'LinkedIn',
-      href: '#',
+      href: 'https://www.linkedin.com/in/abdelrhman-ghowil/',
       color: 'from-blue-600 to-blue-700',
     },
     {
       icon: Github,
       label: 'GitHub',
-      href: '#',
+      href: 'https://github.com/Abdelrhman-Ghowil/',
       color: 'from-gray-600 to-gray-700',
     },
     {
