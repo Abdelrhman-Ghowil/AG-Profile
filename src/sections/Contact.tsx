@@ -80,9 +80,10 @@ const Contact = () => {
       color: 'from-blue-600 to-blue-700',
     },
     {
-      icon: Globe,
-      label: 'Profile',
-      href: 'https://abdelrhmanghowil.vercel.app/',
+
+      icon: Github,
+      label: 'GitHub',
+      href: 'https://github.com/Abdelrhman-Ghowil/',
       color: 'from-gray-600 to-gray-700',
     },
     {
